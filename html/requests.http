@@ -1,0 +1,10 @@
+### Create a ticket (201)
+POST http://localhost:8080/api/v1/tickets
+Content-Type: application/json
+
+{
+  "eventId": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+  "buyerName": "Ana Gómez",
+  "buyerEmail": "ana.gomez@email.com",
+  "price": 30.00
+}
