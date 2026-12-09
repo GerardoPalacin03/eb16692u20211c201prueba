@@ -12,5 +12,14 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
  */
 @SpringBootApplication
 public class Eb16692u20211c201pruebaApplication {
+    /**
+     * Application entry point.
+     *
+     * @param args command line arguments
+     */
+    public static void main(String[] args) {
+
+        SpringApplication.run(Eb16692u20211c201pruebaApplication.class, args);
+    }
 
 }
