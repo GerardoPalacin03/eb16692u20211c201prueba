@@ -1,4 +1,4 @@
-package com.eventora.platform.u20211c201.ticketing.domain.repository;
+package com.eventora.platform.u20211c201.ticketing.domain.repositories;
 
 import com.eventora.platform.u20211c201.ticketing.domain.model.aggregates.Ticket;
 
